@@ -31,9 +31,9 @@
       top: 70px;
       overflow-y: auto;
       /* calculate height of nav list
-         viewport height - nav height - masthead x-padding
+         height - nav height - masthead x-padding
       */
-      height: calc(100vh - #{$nav-height} - 200px);
+      height: calc(100% - #{$nav-height} - 200px);
     }
   }
 
